@@ -1,0 +1,6 @@
+  livekit-agents[silero,turn-detector,google]~=1.3
+  livekit-plugins-noise-cancellation~=0.2
+  livekit-plugins-namo-turn-detector
+  python-dotenv
+  tritonclient[grpc]
+  fastapi
